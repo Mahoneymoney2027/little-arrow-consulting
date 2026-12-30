@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mahoneymoney2027.github.io/little-arrow-consulting/sitemap.xml
+Sitemap: https://consulting.littlearrowenterprisesllc.com/sitemap.xml
